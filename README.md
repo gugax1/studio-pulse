@@ -1,6 +1,6 @@
 # Landing page Studio Pulse
 
-Página estática do Studio Pulse em Petrópolis, publicada na Vercel a partir do repositório `gugax1/studio-pulse`. Abra `index.html` em um navegador para pré-visualizar.
+Página estática do Studio Pulse em Petrópolis, publicada em [studiopulsee.vercel.app](https://studiopulsee.vercel.app/) a partir do repositório `gugax1/studio-pulse`. O endereço anterior com `beta` redireciona permanentemente para o novo. Abra `index.html` em um navegador para pré-visualizar.
 
 ## Conteúdo e imagens
 
