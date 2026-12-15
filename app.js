@@ -44,7 +44,7 @@ updateProgress();
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 if (!reduceMotion && "IntersectionObserver" in window) {
-  const revealItems = document.querySelectorAll(".section-head, .modality-card, .court-copy, .space-item, .real-gallery-card, .location-info, .map-box, .final-inner");
+  const revealItems = document.querySelectorAll(".section-head, .modality-card, .court-copy, .space-item, .location-info, .map-box, .final-inner");
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
       if (entry.isIntersecting) {
