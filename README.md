@@ -1,16 +1,20 @@
 # Landing page Studio Pulse
 
-Página estática em português brasileiro, preparada para celular e desktop. Para pré-visualizar, abra `index.html` no navegador ou use um servidor local de sua preferência.
+Página estática do Studio Pulse em Petrópolis, publicada na Vercel a partir do repositório `gugax1/studio-pulse`. Abra `index.html` em um navegador para pré-visualizar.
 
-## Antes de publicar
+## Conteúdo e imagens
 
-1. O mapa interativo já é incorporado na página por um iframe do Google Maps. Uma chave restrita da **Maps Embed API** pode ser adicionada em `config.js` para usar o endpoint oficial com Place ID. Para fotografias do Google, ative **Maps JavaScript API** e **Places API (New)** e preencha `mapsJavaScriptApiKey`. Chaves de navegador aparecem no código da página; não use uma credencial secreta de servidor.
-2. Confirme o Place ID `ChIJz9bmOAMHmQARskjOzg4UmCc` contra o perfil correto do Studio Pulse, Av. Barão do Rio Branco, 1602, Petrópolis. O código também verifica nome e cidade antes de mostrar fotografias. O mapa e a galeria têm alternativas clicáveis quando a API não está configurada.
-3. **Situação em 14/12/2026:** o perfil fornecido no Google Maps exibe apenas um logotipo enviado pelo proprietário e uma imagem do Street View; não há fotos dos ambientes ou da quadra para usar no hero e na galeria. Solicite fotos originais autorizadas da academia ou a publicação de fotos reais no perfil. Depois, confira visualmente quais fotos mostram a unidade e registre somente os índices aprovados em `approvedPhotoIndexes` em `config.js`, por exemplo `[0, 2, 4]`. O primeiro índice aprovado alimenta o hero. Os índices podem mudar conforme a seleção retornada pela API; revise após ativar e periodicamente. A página solicita as fotos diretamente pela API, mostra crédito do autor quando fornecido e link da foto original. Nunca copie as URLs retornadas para o projeto.
-4. Se a academia fornecer fotos originais autorizadas, substitua a integração de fotografias por arquivos próprios otimizados, com autorização de uso. Não use fotos de outras unidades nem as capturas de referência como fotos da academia.
-5. Providencie os termos de uso e a política de privacidade públicos exigidos para o uso da Maps JavaScript API, incorporando os termos e a política do Google. Valide créditos e links antes da publicação.
+- WhatsApp: +55 24 99215-7509. Horários: segunda a sexta, 6h–22h; sábado e domingo, 8h–12h.
+- Fotografias do [Instagram oficial @studiopulsee](https://www.instagram.com/studiopulsee/?hl=en): [musculação](https://www.instagram.com/studiopulsee/reel/DKCrLqruyEC/), [quadra](https://www.instagram.com/studiopulsee/reel/DKFHMN4uAnz/) e [treino](https://www.instagram.com/studiopulsee/reel/Dd6r4ihR6R-/). Cada imagem no site tem link para sua publicação de origem.
+- Os três arquivos locais somam cerca de 107 KB. São miniaturas JPEG fornecidas pelo Instagram, já leves; não foram recomprimidas para evitar perda adicional. Se a academia fornecer os originais, substitua-os por versões WebP/AVIF em tamanhos adaptados ao celular e desktop.
+- O mapa interativo está incorporado. `config.js` aceita uma chave de navegador opcional, restrita ao domínio e à Maps Embed API, para usar o endpoint com Place ID.
 
-Os cartões não exibem preços ou condições contratuais. Todos os CTAs de modalidade iniciam uma conversa no WhatsApp oficial informado pelo cliente. A URL de rota aponta para o perfil enviado pelo cliente.
+## Segurança e acessibilidade
 
-Fontes técnicas: [Place Photos na Maps JavaScript API](https://developers.google.com/maps/documentation/javascript/place-photos), [regras de atribuição](https://developers.google.com/maps/documentation/javascript/policies), [Maps Embed API](https://developers.google.com/maps/documentation/embed/embedding-map).
+- Site estático, sem formulários, cookies próprios, contas ou armazenamento de dados pessoais.
+- A Vercel envia CSP, HSTS, Referrer-Policy, Permissions-Policy, X-Frame-Options e X-Content-Type-Options, definidos em `vercel.json`.
+- Menu operável por teclado, foco visível e animações desativadas com `prefers-reduced-motion`.
+- Consulte as políticas de privacidade dos serviços externos usados: Google Maps, Google Fonts, Instagram e WhatsApp.
+
+Valores, condições contratuais e depoimentos não foram inventados.
 
